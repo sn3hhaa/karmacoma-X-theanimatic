@@ -50,6 +50,11 @@ output/
 frames/
 **/frames/
 
+# The two finished masters are published in film/ — the only videos in the repository.
+!film/
+!film/karmacoma_pencil_1080p.mp4
+!film/karmacoma_animated_1080p.mp4
+
 # Small approved previews live in docs/media and are committed explicitly.
 !docs/media/
 !docs/media/*.gif

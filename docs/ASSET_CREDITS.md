@@ -7,9 +7,9 @@ is not affiliated with, sponsored by or endorsed by the rights holders.
 
 - *Attack on Titan* (*Shingeki no Kyojin*), its characters, designs, the Survey Corps and the Wings of Freedom
   emblem belong to Hajime Isayama, Kodansha and their respective licensors and rights holders.
-- "Karmacoma" is a copyrighted song by Massive Attack. **No recording or file of the song is included in this
-  repository**, and the videos made here are silent. Music is added separately, outside this repository,
-  from an appropriately licensed source.
+- "Karmacoma" is a copyrighted song by Massive Attack. **The song file itself is not included in this
+  repository.** The two masters are silent; the animated post cut (`film/karmacoma_animated_x_post.mp4`) carries a
+  30-second excerpt of the song under the fan film. All rights in the music remain with its owners.
 
 ## Inputs
 

@@ -20,6 +20,7 @@
 <p align="center">
   <a href="film/karmacoma_pencil_1080p.mp4"><b>▶ Watch the pencil version</b></a> &nbsp;·&nbsp;
   <a href="film/karmacoma_animated_1080p.mp4"><b>▶ Watch the animated version</b></a> &nbsp;·&nbsp;
+  <a href="film/karmacoma_animated_x_post.mp4"><b>♪ Animated, with music</b></a> &nbsp;·&nbsp;
   <a href="docs/SHOT_LIST.md">Shot list</a> &nbsp;·&nbsp;
   <a href="docs/ASSET_CREDITS.md">Credits</a>
 </p>
@@ -137,7 +138,7 @@ failed shots are retried only when named with `--retry`.
 ## Repository layout
 
 ```
-film/                the two finished 30 s masters (silent)
+film/                the two silent 30 s masters, plus the animated post cut with music and watermark
 assets/storyboard/   master storyboard, 12 panels, 12 pencil sketch first frames
 assets/references/   style references
 prompts/shared/      shots.json — shot direction shared by both versions
@@ -155,7 +156,8 @@ Individual clips and intermediates in `output/` and `work/` stay local and are n
 - Direction, storyboard and edit — [@sn3hhaa](https://github.com/sn3hhaa), built with Claude Code.
 - **Unofficial fan work, not an official trailer.** *Attack on Titan* and its characters belong to Hajime
   Isayama, Kodansha and their respective rights holders, who do not endorse this project.
-- “Karmacoma” is copyrighted music by Massive Attack. No song file is in this repository; both films here are
-  silent and the music is added separately from a licensed source.
+- “Karmacoma” is copyrighted music by Massive Attack; all rights remain with its owners. The post cut in
+  `film/` carries a 30-second excerpt (from 0:50) under the fan film; the song file itself is not in this
+  repository, and the two masters are silent.
 - Style reference images belong to their owners — see [docs/ASSET_CREDITS.md](docs/ASSET_CREDITS.md).
 - No open-source licence has been chosen; all rights in the original code are reserved by the author.

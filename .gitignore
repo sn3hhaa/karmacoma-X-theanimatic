@@ -54,6 +54,7 @@ frames/
 !film/
 !film/karmacoma_pencil_1080p.mp4
 !film/karmacoma_animated_1080p.mp4
+!film/karmacoma_animated_x_post.mp4
 
 # Small approved previews live in docs/media and are committed explicitly.
 !docs/media/

@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/media/banner.jpg" alt="The Scouts charge — pencil sketch on the left, 2D anime on the right" width="100%">
+  <img src="docs/media/banner.jpg" alt="The Scouts charge under the Wings of Freedom" width="100%">
 </p>
 
 <h1 align="center">KARMACOMA — THE ANIMATIC</h1>
@@ -48,16 +48,8 @@ Twelve shots, 2.5 seconds each, made twice and meant to be cut against each othe
 </table>
 
 <p align="center">
-  <img src="docs/media/compare_SH0060.gif" alt="SH0060 — the Scouts launch through the city, pencil and animated" width="760"><br>
-  <sub>SH0060 · the Scouts launch through the city</sub>
-</p>
-<p align="center">
   <img src="docs/media/compare_SH0070.gif" alt="SH0070 — Mikasa in flight, pencil and animated" width="760"><br>
   <sub>SH0070 · Mikasa in flight</sub>
-</p>
-<p align="center">
-  <img src="docs/media/compare_SH0090.gif" alt="SH0090 — Eren transforms, pencil and animated" width="760"><br>
-  <sub>SH0090 · Eren transforms</sub>
 </p>
 
 ## Storyboard → pencil → animated
@@ -69,8 +61,6 @@ Twelve shots, 2.5 seconds each, made twice and meant to be cut against each othe
 | **SH0050**<br><sub>The Colossal Titan</sub> | <img src="docs/media/compare/SH0050_storyboard.jpg" width="260"> | <img src="docs/media/compare/SH0050_pencil.jpg" width="260"> | <img src="docs/media/compare/SH0050_animated.jpg" width="260"> |
 | **SH0080**<br><sub>Levi to the nape</sub> | <img src="docs/media/compare/SH0080_storyboard.jpg" width="260"> | <img src="docs/media/compare/SH0080_pencil.jpg" width="260"> | <img src="docs/media/compare/SH0080_animated.jpg" width="260"> |
 | **SH0100**<br><sub>Titan versus Titan</sub> | <img src="docs/media/compare/SH0100_storyboard.jpg" width="260"> | <img src="docs/media/compare/SH0100_pencil.jpg" width="260"> | <img src="docs/media/compare/SH0100_animated.jpg" width="260"> |
-| **SH0120**<br><sub>The charge</sub> | <img src="docs/media/compare/SH0120_storyboard.jpg" width="260"> | <img src="docs/media/compare/SH0120_pencil.jpg" width="260"> | <img src="docs/media/compare/SH0120_animated.jpg" width="260"> |
-
 <details>
 <summary><b>All 12 shots — contact sheets</b></summary>
 <br>

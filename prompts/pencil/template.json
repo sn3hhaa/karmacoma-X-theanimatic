@@ -1,0 +1,12 @@
+{
+  "_comment": "Version A — v4 (2026-11-30). FIRST FRAME = the author's ChatGPT redraw of each storyboard panel in the rough digital-pen sketch style (assets/storyboard/sketch/, made with prompts/pencil/CHATGPT_SKETCH_PROMPTS.md), pillarboxed to 16:9 with white paper. Kling v3 image-to-video animates from it, so the sketch look is locked from frame one. History: v1 storyboard first frame (clean anime), v2 Omni reference (added colour), v3 FFmpeg pen-filter first frame (flat lilac, not sketchy) — all rejected.",
+  "version": "pencil",
+  "label": "Version A — Pencil Sketch Animatic",
+  "first_frame_source": "sketch",
+  "strip_colour_words": true,
+  "style": "Keep the exact drawing style of the first frame in every frame: a rough hand-drawn digital storyboard sketch on white paper. Loose, overlapping black brush-pen lines, visible construction lines, scribbly grey background lines, flat pastel lilac fill only where it is in the first frame. It stays an unfinished pen sketch the whole time; lines may boil slightly as if redrawn by hand. Limited animation like a storyboard animatic: simple, readable movement.",
+  "lighting_prefix": "Light shown only by the existing flat shapes:",
+  "consistency": "Keep the same composition, camera angle, characters, line style and colours as the first frame; only white, black, grey and lilac. Nothing is redrawn more cleanly, coloured or rendered.",
+  "negative_global": "colour, full colour, anime colouring, clean line art, painting, shading, gradients, 3D render, CGI, photorealistic, realistic skin, green, red, brown, blue, yellow, text, numbers, watermark, logo, timecode, camera overlay, black bars, excessive camera shake, morphing, distorted face, extra fingers, extra limbs, costume change, new characters, scene cut",
+  "cfg_scale": 0.6
+}

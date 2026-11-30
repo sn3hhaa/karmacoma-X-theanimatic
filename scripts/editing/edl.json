@@ -1,0 +1,13 @@
+{
+  "_comment": "Edit decision list. Shot in/out points default to edit_in/edit_out in prompts/shared/shots.json (0.0–2.5 s of each 3 s generated clip). Override a shot's source window per version here, e.g. \"SH0090\": { \"in\": 0.4 }. Duration stays out - in; footage is never retimed. Author's choice (2026-11-30): clean full 16:9 for both versions — no letterbox, no labels, no fades — because the author does the final comparison edit and adds the music.",
+  "fps": 24,
+  "width": 1920,
+  "height": 1080,
+  "letterbox_ratio": null,
+  "fade_in": 0,
+  "fade_out": 0,
+  "versions": {
+    "pencil": { "overrides": {}, "crop_to_sketch": true },
+    "animated": { "overrides": {} }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "Geometry of the 12 frames in assets/storyboard/sketch/sketch_master.webp (1671x941): the author's ChatGPT redraw of the storyboard in the rough digital-pen sketch style (prompts/pencil/CHATGPT_SKETCH_PROMPTS.md). Hand-drawn borders measured from dark-line profiles (columns at x 12/417/835/1250/1658, rows 44-311, 341-600, 630-900); crops are inset ~8 px so no border strokes survive.",
+  "source": "assets/storyboard/sketch/sketch_master.webp",
+  "columns_x": [20, 427, 844, 1259],
+  "width": 392,
+  "rows": [
+    { "y": 54, "height": 248 },
+    { "y": 350, "height": 242 },
+    { "y": 640, "height": 252 }
+  ],
+  "shots": [
+    "SH0010", "SH0020", "SH0030", "SH0040",
+    "SH0050", "SH0060", "SH0070", "SH0080",
+    "SH0090", "SH0100", "SH0110", "SH0120"
+  ]
+}

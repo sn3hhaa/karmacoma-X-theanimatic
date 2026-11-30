@@ -1,0 +1,17 @@
+{
+  "_comment": "Pixel geometry of the 12 image areas inside assets/storyboard/master/storyboard_master.webp (1672x941). Measured from row/column luminance profiles: each cell is a black header strip (shot ID + timecode), the drawn panel, then a light caption strip. Coordinates below are the drawn panel only, inset 2 px from each edge so no header, caption or gutter pixels survive. Crops are lossless copies of the original pixels — nothing is resampled or redrawn.",
+  "source": "assets/storyboard/master/storyboard_master.webp",
+  "source_size": [1672, 941],
+  "columns_x": [6, 425, 843, 1261],
+  "width": 405,
+  "rows": [
+    { "y": 106, "height": 212 },
+    { "y": 396, "height": 209 },
+    { "y": 684, "height": 215 }
+  ],
+  "shots": [
+    "SH0010", "SH0020", "SH0030", "SH0040",
+    "SH0050", "SH0060", "SH0070", "SH0080",
+    "SH0090", "SH0100", "SH0110", "SH0120"
+  ]
+}

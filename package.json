@@ -1,0 +1,17 @@
+{
+  "name": "karmacoma-x-theanimatic",
+  "private": true,
+  "description": "Karmacoma — The Animatic. Unofficial fan-made animatic: storyboard panels to GMI Cloud image-to-video, two styles, FFmpeg edit.",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "panels": "node scripts/storyboard/extract_panels.mjs",
+    "prompts": "node scripts/generation/build_prompts.mjs",
+    "gmi:check": "node scripts/generation/gmi_check.mjs",
+    "estimate": "node scripts/generation/estimate.mjs",
+    "generate": "node scripts/generation/generate.mjs",
+    "dryrun": "node scripts/editing/assemble.mjs --from-panels",
+    "edit": "node scripts/editing/assemble.mjs",
+    "previews": "node scripts/editing/previews.mjs"
+  }
+}

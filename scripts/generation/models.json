@@ -1,0 +1,77 @@
+{
+  "_comment": "Image-to-video model adapters for GMI Cloud. Final videos: pencil = kling-v3-image-to-video (sketch first frame, base64), animated = kling-v3-omni (storyboard panel as reference via image_list). usd_per_second is the rate used for estimates; npm run gmi:check reads live availability and price_info before any spend. Billed rate observed for std 3 s clips: $0.084/s.",
+  "default": "kling-v3-image-to-video",
+  "default_by_version": {
+    "pencil": "kling-v3-image-to-video",
+    "animated": "kling-v3-omni"
+  },
+  "models": {
+    "kling-v3-omni": {
+      "doc": "live schema via GET /models/kling-v3-omni (2026-11-30)",
+      "kind": "omni_reference",
+      "image_transport": "public_url",
+      "fixed": {
+        "mode": "std",
+        "sound": "off",
+        "duration": "3",
+        "aspect_ratio": "16:9"
+      },
+      "supports_negative": false,
+      "supports_cfg": false,
+      "duration_s": 3,
+      "resolution": "720p",
+      "quality_mode": "std",
+      "usd_per_second": 0.084,
+      "price_note": "Version B. Storyboard panel and style images go in image_list as REFERENCES (no first_frame type), addressed in the prompt as <<<image_N>>>. image_list takes URLs, so images go through GMI's upload-url (unguessable public links)."
+    },
+    "kling-v3-image-to-video": {
+      "doc": "https://docs.gmicloud.ai/model-quickstarts/video/kling-v3-image-to-video",
+      "image_field": "image",
+      "image_transport": "base64",
+      "fixed": {
+        "mode": "std",
+        "sound": "off",
+        "duration": "3"
+      },
+      "supports_negative": true,
+      "supports_cfg": false,
+      "duration_s": 3,
+      "resolution": "720p",
+      "quality_mode": "std",
+      "usd_per_second": 0.084,
+      "price_note": "std, no audio. The same doc page also contains a contradictory audio rate; audio is off here."
+    },
+    "kling-v2-6": {
+      "doc": "https://docs.gmicloud.ai/model-quickstarts/video/kling-v2-6",
+      "image_field": "image",
+      "image_transport": "public_url",
+      "fixed": {
+        "mode": "pro",
+        "sound": "no",
+        "duration": "5"
+      },
+      "supports_negative": false,
+      "supports_cfg": true,
+      "duration_s": 5,
+      "resolution": "1080p",
+      "quality_mode": "pro",
+      "usd_per_second": 0.07,
+      "price_note": "no audio. Fallback only: accepts image URLs, not base64, so panels would be uploaded to a public GMI URL. Docs disagree on the sound value (yes/no vs on)."
+    },
+    "Kling-Image2Video-V2.1-Standard": {
+      "doc": "https://docs.gmicloud.ai/model-quickstarts/video/kling-image2video-v2.1-standard",
+      "image_field": "image",
+      "image_transport": "base64",
+      "fixed": {
+        "duration": "5"
+      },
+      "supports_negative": true,
+      "supports_cfg": true,
+      "duration_s": 5,
+      "resolution": "720p",
+      "quality_mode": "standard",
+      "usd_per_second": 0.056,
+      "price_note": "older model; fallback if kling-v3 is unavailable."
+    }
+  }
+}

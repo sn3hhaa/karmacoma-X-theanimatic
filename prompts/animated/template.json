@@ -1,0 +1,12 @@
+{
+  "_comment": "Version B — REFERENCE mode v4 (2026-11-30). Author's choice: cinematic 2D anime (as in the approved SH0030 Omni test) in an Attack on Titan golden-dawn palette. <<<image_1>>> = storyboard panel (story, composition, characters, action ONLY). No style images: the 3D reference-video frames would pull the look toward 3D, and the neon screenshots caused the teal light; the look is described in the prompt. Kling v3 Omni has no negative_prompt, so the avoid list is in the prompt. History: v1 panel as first frame (opened as a sketch), v2 neon refs (wrong colour), v3 3D video refs (superseded before generation).",
+  "version": "animated",
+  "label": "Version B — Animated Cinematic",
+  "mode": "reference",
+  "style_refs": [],
+  "intro": "A shot from a high-end cinematic 2D anime feature film set in the world of Attack on Titan. Story, composition, camera angle, characters, poses and action come from the storyboard <<<image_1>>>; redraw it as finished, fully coloured anime, not its pencil drawing style or lavender tint.",
+  "style": "Anime style: crisp clean line art, cel-shaded characters with two-tone hard shadows and soft highlights, expressive detailed eyes, richly painted detailed backgrounds, dramatic cinematic lighting with strong rim light, atmospheric haze, drifting dust and steam, subtle film grain, smooth fluid animation. Attack on Titan palette: warm golden dawn sunlight, amber highlights, brown leather Survey Corps jackets and harness straps, white trousers, dark green hooded cloaks with the blue-and-white Wings of Freedom emblem, grey stone walls, terracotta medieval rooftops, white Titan steam, Titans with red exposed muscle, pale blue-gold sky, natural skin tones, muted film grade.",
+  "rules": "Fully coloured finished anime from the very first frame: never a sketch, line drawing or storyboard. No neon, no teal or cyan light, no purple or lavender tint, no 3D CGI look.",
+  "lighting_prefix": "Lighting:",
+  "negative_global": "photorealistic live action, 3D render, text, subtitles, watermark, camera shake, morphing, distorted face, extra fingers, extra limbs, costume change, new characters, scene cut"
+}

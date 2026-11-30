@@ -1,0 +1,14 @@
+{
+  "_comment": "Style frames pulled from the author's reference video (a 'Storyboard vs Final film' breakdown, 720x1280 vertical; picture area 720x404 at y=438). Pencil frames: the digital-pen storyboard shots WITHOUT viewfinder overlays, with the top strip (shot label / letterbox) cropped off. Animated frames: the finished stylised-3D shots, colour-graded to a warm, near-sepia neutral so they carry rendering style but not their neon teal/red palette (colour comes from the prompt). FFmpeg crops and grade only — nothing generated.",
+  "source": "assets/references/video/reference_storyboard_vs_final.mp4",
+  "picture_crop": "720:404:0:438",
+  "neutral_grade": "hue=s=0.12,colorbalance=rs=0.10:gs=0.03:bs=-0.10:rm=0.10:gm=0.04:bm=-0.08:rh=0.06:bh=-0.06,eq=gamma=1.15:contrast=1.05",
+  "frames": [
+    { "out": "assets/references/pencil/video_pen_face.png", "t": 12, "crop": "690:280:15:82", "grade": false, "shows": "flat grey value blocks, hard-edged violet shadow over a lavender-filled face, bold black contour" },
+    { "out": "assets/references/pencil/video_pen_back.png", "t": 18.3, "crop": "720:322:0:82", "grade": false, "shows": "loose thin grey construction/perspective lines on white, lavender-filled figure with black outline" },
+    { "out": "assets/references/pencil/video_pen_doorway.png", "t": 24, "crop": "720:322:0:82", "grade": false, "shows": "mid/dark grey blocks for secondary figures and set, single lavender-filled main character" },
+    { "out": "assets/references/animated/video_final_face_neutral.png", "t": 15, "crop": "720:404:0:0", "grade": true, "shows": "stylised 3D face, hand-painted texture, single hard key light" },
+    { "out": "assets/references/animated/video_final_back_neutral.png", "t": 19.5, "crop": "720:404:0:0", "grade": true, "shows": "stylised 3D character from behind, detailed environment, haze, depth of field" },
+    { "out": "assets/references/animated/video_final_figure_neutral.png", "t": 25.8, "crop": "720:404:0:0", "grade": true, "shows": "full-body stylised 3D character, sculpted costume detail, volumetric smoke" }
+  ]
+}

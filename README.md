@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/media/banner.jpg" alt="The Scouts charge under the Wings of Freedom" width="100%">
+  <img src="docs/media/banner_animated.jpg" alt="The Scouts charge under the Wings of Freedom" width="100%">
 </p>
 
 <h1 align="center">KARMACOMA — THE ANIMATIC</h1>
